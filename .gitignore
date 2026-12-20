@@ -1,0 +1,13 @@
+# Local-only references, backups, previews and scratch tooling
+_backup/
+_ref/
+_scratch/
+_tools/
+preview/
+MikuMikuRig*.zip
+*.blend
+*.blend1
+
+# Blender / Python caches
+__pycache__/
+*.py[cod]
