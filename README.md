@@ -1,4 +1,4 @@
-# HemLift · 用手自然提起 MMD 裙摆
+# HemLift
 
 HemLift 是一个Blender插件，用于更方便的制作提起裙摆的MMD动画。
 目前可以在4.5 LTS上使用完整功能。
